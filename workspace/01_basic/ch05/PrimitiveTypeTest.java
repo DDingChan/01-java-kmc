@@ -51,5 +51,7 @@ public class PrimitiveTypeTest {
         System.out.println(PI * 5 * 5);
 //        PI = 3.14; 상수는 재할당이 불가능하다.
         System.out.println(PI * 4 * 4);
+
+
     }
 }

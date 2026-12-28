@@ -1,6 +1,6 @@
 package ch05;
 // 완성본은 ch05.PrimitiveTypeSolve.java로 작성하세요.
-public class PrimitiveTypeSolv {
+public class PrimitiveTypeSolve {
     public static void main(String[] args) {
         System.out.println("=== [문제 1] 기본 자료형과 변수 선언 ===");
         // [문제 1-1] 이름, 나이, 키, 학점, 수강 여부(true)를 알맞은 자료형의 변수로 선언하고 출력하세요.

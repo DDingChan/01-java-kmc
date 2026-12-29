@@ -29,7 +29,6 @@ public class scannerSolve {
 
         System.out.printf("%s님의 총점: %d, 평균: %.1f", name, TotalScore, avg);
 
-
         scanner.close();
     }
 }

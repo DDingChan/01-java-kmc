@@ -12,10 +12,12 @@ import java.util.Scanner;
 // - 그 외의 점수 (음수이거나 100점을 초과하는 경우): "올바르지 않은 점수입니다." 출력
 public class IfSolve {
     public static void main(String[] args) {
-        int score = 89;
+        int score = -3;
 
         // 이곳에 코드를 작성하세요.
-        if(score>=90){
+        if(score>=101 || score<0){
+            System.out.println("올바르지 않은 점수입니다.");
+        }else if(score>=90){
             System.out.println("A");
         }else if(score>=80){
             System.out.println("B");
@@ -26,5 +28,6 @@ public class IfSolve {
         }else{
             System.out.println("F");
         }
+
     }
 }

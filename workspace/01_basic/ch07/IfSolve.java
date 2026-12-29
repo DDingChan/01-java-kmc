@@ -17,11 +17,11 @@ public class IfSolve {
         // 이곳에 코드를 작성하세요.
         if(score>=90){
             System.out.println("A");
-        }else if(score>=80/* && score<=89*/){
+        }else if(score>=80){
             System.out.println("B");
-        }else if(score>=70/* && score<=79*/){
+        }else if(score>=70){
             System.out.println("C");
-        }else if(score>=60/* && score<=69*/){
+        }else if(score>=60){
             System.out.println("D");
         }else{
             System.out.println("F");
